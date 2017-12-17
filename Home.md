@@ -3,6 +3,6 @@ This wiki briefs about the repositories present under this organization.
 
 ## Repositories
 
-1. [**test_data:**](https://github.com/IGVC-IITK/test_data)
+1. [**resources:**](https://github.com/IGVC-IITK/resources)
 
-The repository presently contains camera calibration data and a README.md file. The README of this repository has links to various bag files that can be used for simulation.
+The repository presently contains calibration data of various sensors and a README.md file. The README of this repository has links to various bag files that can be used for simulation and testing.
